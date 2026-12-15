@@ -9,27 +9,27 @@
     <clipPath id="bar-round"><rect x="25" y="0" width="300" height="8" rx="4" /></clipPath>
   </defs>
   <g transform="translate(0, 47)" clip-path="url(#bar-round)">
-    <rect x="25.0" y="0" width="103.8" height="8" fill="#3572A5" />
-    <rect x="130.8" y="0" width="45.4" height="8" fill="#3178c6" />
+    <rect x="25.0" y="0" width="103.7" height="8" fill="#3572A5" />
+    <rect x="130.7" y="0" width="45.4" height="8" fill="#3178c6" />
     <rect x="178.1" y="0" width="35.7" height="8" fill="#f1e05a" />
-    <rect x="215.9" y="0" width="29.0" height="8" fill="#4A76B8" />
-    <rect x="246.8" y="0" width="26.3" height="8" fill="#663399" />
-    <rect x="275.1" y="0" width="17.7" height="8" fill="#e34c26" />
+    <rect x="215.8" y="0" width="29.1" height="8" fill="#4A76B8" />
+    <rect x="246.9" y="0" width="26.3" height="8" fill="#663399" />
+    <rect x="275.2" y="0" width="17.7" height="8" fill="#e34c26" />
     <rect x="294.8" y="0" width="6.5" height="8" fill="#00ADD8" />
     <rect x="303.3" y="0" width="6.3" height="8" fill="#89e051" />
-    <rect x="311.7" y="0" width="5.9" height="8" fill="#858585" />
-    <rect x="319.5" y="0" width="5.5" height="8" fill="#62A8D6" />
+    <rect x="311.6" y="0" width="5.9" height="8" fill="#858585" />
+    <rect x="319.6" y="0" width="5.4" height="8" fill="#62A8D6" />
   </g>
   <g>
-    <circle cx="30" cy="74" r="5" fill="#3572A5" /><text x="41" y="78" class="lang">Python 36.79%</text>
-    <circle cx="30" cy="95" r="5" fill="#3178c6" /><text x="41" y="99" class="lang">TypeScript 16.09%</text>
-    <circle cx="30" cy="116" r="5" fill="#f1e05a" /><text x="41" y="120" class="lang">JavaScript 12.66%</text>
-    <circle cx="30" cy="137" r="5" fill="#4A76B8" /><text x="41" y="141" class="lang">MQL5 10.27%</text>
-    <circle cx="30" cy="158" r="5" fill="#663399" /><text x="41" y="162" class="lang">CSS 9.33%</text>
-    <circle cx="193" cy="74" r="5" fill="#e34c26" /><text x="204" y="78" class="lang">HTML 6.27%</text>
+    <circle cx="30" cy="74" r="5" fill="#3572A5" /><text x="41" y="78" class="lang">Python 36.78%</text>
+    <circle cx="30" cy="95" r="5" fill="#3178c6" /><text x="41" y="99" class="lang">TypeScript 16.10%</text>
+    <circle cx="30" cy="116" r="5" fill="#f1e05a" /><text x="41" y="120" class="lang">JavaScript 12.65%</text>
+    <circle cx="30" cy="137" r="5" fill="#4A76B8" /><text x="41" y="141" class="lang">MQL5 10.31%</text>
+    <circle cx="30" cy="158" r="5" fill="#663399" /><text x="41" y="162" class="lang">CSS 9.32%</text>
+    <circle cx="193" cy="74" r="5" fill="#e34c26" /><text x="204" y="78" class="lang">HTML 6.26%</text>
     <circle cx="193" cy="95" r="5" fill="#00ADD8" /><text x="204" y="99" class="lang">Go 2.31%</text>
     <circle cx="193" cy="116" r="5" fill="#89e051" /><text x="204" y="120" class="lang">Shell 2.24%</text>
-    <circle cx="193" cy="137" r="5" fill="#858585" /><text x="204" y="141" class="lang">PowerShell 2.09%</text>
+    <circle cx="193" cy="137" r="5" fill="#858585" /><text x="204" y="141" class="lang">PowerShell 2.10%</text>
     <circle cx="193" cy="158" r="5" fill="#62A8D6" /><text x="204" y="162" class="lang">MQL4 1.93%</text>
   </g>
 </svg>
